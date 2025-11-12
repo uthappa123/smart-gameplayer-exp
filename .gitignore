@@ -1,0 +1,210 @@
+# Azure Gaming Player Experience Platform - .gitignore
+
+# ============================================================
+# Azure & Deployment
+# ============================================================
+*.parameters.json
+*.env
+.env.local
+.env.*.local
+local.settings.json
+
+# Bicep build outputs
+*.bicep.json
+bicepparam.json
+
+# Azure credentials
+.azure/
+azureauth.json
+credentials.json
+
+# ============================================================
+# .NET / C# (Azure Functions)
+# ============================================================
+bin/
+obj/
+*.user
+*.suo
+*.cache
+.vs/
+.vscode/settings.json
+.vscode/launch.json
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# Test Results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Azure Functions
+__blobstorage__/
+__queuestorage__/
+__azurite_db*__.json
+.python_packages/
+
+# ============================================================
+# Python (ML & Scripts)
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+.conda/
+mlruns/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# ML artifacts
+models/
+*.pkl
+*.h5
+*.onnx
+*.joblib
+
+# Azure ML
+.azureml/
+azureml-logs/
+outputs/
+
+# ============================================================
+# Node.js / Next.js (Frontend)
+# ============================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Production
+/build
+/.next/
+/out/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Misc
+.DS_Store
+*.pem
+.cache
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# ============================================================
+# IDEs & Editors
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ============================================================
+# OS Files
+# ============================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ============================================================
+# Logs & Temp Files
+# ============================================================
+*.log
+logs/
+*.tmp
+*.temp
+temp/
+tmp/
+
+# ============================================================
+# Testing & Generated Data
+# ============================================================
+test.json
+events.json
+output.json
+telemetry_*.json
+sample_output.json
+
+# Test coverage
+htmlcov/
+.coverage
+.coverage.*
+
+# ============================================================
+# Documentation Build
+# ============================================================
+docs/_build/
+docs/.doctrees/
+site/
+
+# ============================================================
+# Keep Essential Files
+# ============================================================
+!sample_event.json
+!.gitkeep
